@@ -1,0 +1,10 @@
+* cl-freelock
+
+Lock-free concurrency primitives, written in pure Common Lisp.
+
+|---------+---------------------------------------------------|
+| source  | git:https://github.com/ItsMeForLua/cl-freelock    |
+| commit  | 4d036d3                                           |
+| systems | cl-freelock                                       |
+|---------+---------------------------------------------------|
+
